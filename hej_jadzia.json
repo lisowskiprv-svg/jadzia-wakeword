@@ -3,7 +3,7 @@
   "wake_word": "Hej, Jadzia",
   "author": "Custom",
   "website": "",
-  "model": "https://github.com/lisowskiprv-svg/jadzia-wakeword/raw/refs/heads/main/hej_jadzia.tflite",
+  "model": "https://githubusercontent.com/lisowskiprv-svg/jadzia-wakeword/main/hej_jadzia.tflite",
   "trained_languages": ["pl"],
   "version": 2,
   "micro": {
